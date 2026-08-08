@@ -6,7 +6,7 @@ Macky Maun
 
 ## Course and Section
 
-Bachelor of Science in Information Technology (BSIT) - BSIT 3A
+Bachelor of Science in Information Technology (BSIT) - BSIT 3C
 
 ## Project Description
 
@@ -32,13 +32,7 @@ interests, contact information, and career goals.
 - CSS
 
 ## Live Website
-
-Add your GitHub Pages link here after publishing the website.
+https://maunmacky08.github.io/resume-website/
 
 ## GitHub Repository
-
-Add your GitHub repository link here after creating the repository.
-
-## Screenshot
-
-A screenshot of the website can be added here after the website is completed.
+https://github.com/maunmacky08/resume-website
